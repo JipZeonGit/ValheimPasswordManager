@@ -1,0 +1,20 @@
+﻿* text=auto
+
+*.cs text
+*.csproj text
+*.md text
+*.ps1 text
+*.json text
+*.cfg text
+*.yml text
+*.yaml text
+*.gitignore text
+*.gitattributes text
+
+*.dll binary
+*.pdb binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.zip binary

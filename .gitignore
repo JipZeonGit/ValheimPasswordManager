@@ -1,0 +1,33 @@
+# Build outputs
+**/bin/
+**/obj/
+
+# Local .NET / NuGet caches
+.appdata/
+.dotnet/
+.nuget/
+
+# IDE / editor
+.vs/
+.vscode/
+*.user
+*.suo
+*.userprefs
+*.rsuser
+
+# Local development references and source mirrors
+references/BepInEx/
+references/Valheim/
+third_party/
+
+# Runtime/test data
+*.log
+*.bak
+*.tmp
+*.cache
+JipZeonGit.Valheim.PasswordManager.json
+JipZeonGit.Valheim.PasswordManager.json.corrupt-*.bak
+
+# OS noise
+Thumbs.db
+Desktop.ini
