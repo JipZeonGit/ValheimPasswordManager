@@ -1,5 +1,9 @@
 ﻿# Valheim Password Manager
 
+[English](#english) | [简体中文](#zh-cn)
+
+<a id="zh-cn"></a>
+
 ## 中文说明
 
 一个基于 `BepInEx 5 + Harmony` 的 Valheim 纯客户端 Mod，用来增强“进入有密码的服务器时”的原版密码输入界面。
@@ -145,6 +149,7 @@ dotnet build .\src\ValheimPasswordManager\ValheimPasswordManager.csproj -c Debug
 
 ---
 
+<a id="english"></a>
 ## English
 
 A `BepInEx 5 + Harmony` client-side mod for Valheim that enhances the vanilla password dialog shown when joining password-protected servers.

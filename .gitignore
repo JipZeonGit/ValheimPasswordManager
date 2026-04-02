@@ -31,3 +31,21 @@ JipZeonGit.Valheim.PasswordManager.json.corrupt-*.bak
 # OS noise
 Thumbs.db
 Desktop.ini
+
+# Releases
+releases/
+# Release notes and release packages
+docs/ReleaseNotes-*.md
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.dll
+*.pdb
+*.exe
+*.sha256
+SHA256SUMS.txt
+Thunderstore/
+Nexus/
+release/
